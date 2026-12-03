@@ -1,4 +1,4 @@
-<img width="1700" height="460" alt="github-header-banner" src="./githubbanner.png" />
+<img width="1700" height="460" alt="github-header-banner" src="Abhinav Saxena Cyberpunk Developer Banner.png" />
 
 <h1 align="center">Hi 👋, I'm Abhinav Saxena</h1>
 <h3 align="center">A Passionate frontend and backend developer from India</h3>
